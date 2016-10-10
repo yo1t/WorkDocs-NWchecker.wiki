@@ -1,7 +1,6 @@
 Welcome to the WorkDocs-NWchecker wiki!
 (日本語の説明は下の方にあります。)
-
-# WorkDocs-NWchecker
+***
 
 ## What is this?
 When it is connected to a particular WiFi, the script to stop the process of Amazon WorkDocs sync client. Coding in PoweShell.
